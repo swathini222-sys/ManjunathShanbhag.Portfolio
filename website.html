@@ -1,0 +1,464 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Kapil Shanbhag Portfolio</title>
+
+  <!-- GOOGLE FONT -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+  <style>
+
+    *{
+      margin:0;
+      padding:0;
+      box-sizing:border-box;
+      font-family:'Poppins',sans-serif;
+      scroll-behavior:smooth;
+    }
+
+    body{
+      background:#0e0e0e;
+      color:#fff;
+      overflow-x:hidden;
+    }
+
+    a{
+      text-decoration:none;
+      color:white;
+    }
+
+    /* ================= NAVBAR ================= */
+
+    nav{
+      width:100%;
+      padding:20px 8%;
+      display:flex;
+      justify-content:space-between;
+      align-items:center;
+      position:fixed;
+      top:0;
+      left:0;
+      z-index:1000;
+      background:rgba(0,0,0,0.8);
+      backdrop-filter:blur(10px);
+    }
+
+    nav h1{
+      font-size:28px;
+      color:#c326d8;
+      font-weight:700;
+    }
+
+    nav ul{
+      display:flex;
+      list-style:none;
+      gap:30px;
+    }
+
+    nav ul li a{
+      font-size:16px;
+      transition:0.3s;
+    }
+
+    nav ul li a:hover{
+      color:#c326d8;
+    }
+
+    /* ================= HERO SECTION ================= */
+
+    .hero{
+      min-height:100vh;
+      padding:140px 8% 80px;
+      display:flex;
+      justify-content:center;
+      align-items:center;
+      gap:60px;
+      flex-wrap:wrap;
+    }
+
+    .hero-text{
+      flex:1;
+      min-width:300px;
+    }
+
+    .hero-text h3{
+      font-size:28px;
+      color:#c326d8;
+      margin-bottom:10px;
+    }
+
+    .hero-text h1{
+      font-size:65px;
+      line-height:1.1;
+      margin-bottom:20px;
+    }
+
+    .hero-text span{
+      font-size:32px;
+      color:#38bdf8;
+      font-weight:600;
+    }
+
+    .hero-text p{
+      color:#d1d1d1;
+      line-height:1.8;
+      margin:25px 0;
+      max-width:600px;
+    }
+
+    .btn{
+      display:inline-block;
+      padding:14px 35px;
+      background:#c326d8;
+      color:#fff;
+      border-radius:50px;
+      font-weight:600;
+      transition:0.3s;
+    }
+
+    .btn:hover{
+      transform:translateY(-5px);
+      box-shadow:0 10px 20px rgba(56,189,248,0.4);
+    }
+
+    .hero-image{
+      flex:1;
+      min-width:300px;
+      display:flex;
+      justify-content:center;
+      align-items:center;
+    }
+
+    .hero-image img{
+      width:100%;
+      max-width:500px;
+      border-radius:25px;
+      object-fit:cover;
+      box-shadow:0 10px 30px rgba(0,0,0,0.5);
+    }
+
+    /* ================= SECTION TITLE ================= */
+
+    .section-title{
+      text-align:center;
+      font-size:48px;
+      margin-bottom:60px;
+      color:#c326d8;
+      font-weight:700;
+    }
+
+    /* ================= ABOUT SECTION ================= */
+
+    .about{
+      padding:100px 8%;
+      background:#111;
+    }
+
+    .about-container{
+      display:flex;
+      justify-content:center;
+      align-items:center;
+      gap:50px;
+      flex-wrap:wrap;
+    }
+
+    .about-card{
+      background:#1b1b1b;
+      border-radius:20px;
+      overflow:hidden;
+      box-shadow:0 10px 30px rgba(0,0,0,0.4);
+      transition:0.4s;
+    }
+
+    .about-card:hover{
+      transform:translateY(-10px);
+    }
+
+    .video-card{
+      flex:1;
+      min-width:320px;
+      max-width:500px;
+    }
+
+    .video-card video{
+      width:100%;
+      display:block;
+      border-radius:20px;
+    }
+
+    .text-card{
+      flex:1;
+      min-width:320px;
+      max-width:600px;
+      padding:40px;
+    }
+
+    .text-card h2{
+      font-size:36px;
+      margin-bottom:20px;
+      color:#c326d8;
+    }
+
+    .text-card p{
+      font-size:17px;
+      line-height:1.9;
+      color:#d1d1d1;
+    }
+
+    /* CONTACT SECTION */
+
+    .contact{
+      width:100%;
+      padding:80px 10%;
+    }
+
+    .contact-title{
+      text-align:center;
+      font-size:45px;
+      color :#c326d8;
+      margin-bottom:50px;
+    }
+
+    .contact-container{
+      display:flex;
+      justify-content:center;
+      align-items:flex-start;
+      gap:40px;
+      flex-wrap:wrap;
+    }
+
+
+    /* RIGHT SIDE */
+
+    .contact-info{
+      flex:1;
+      min-width:280px;
+      background:#1e293b;
+      padding:40px;
+      border-radius:20px;
+      box-shadow:0 0 20px rgba(0,0,0,0.4);
+    }
+
+    .contact-info h2{
+      font-size:30px;
+      margin-bottom:30px;
+      color:#c326d8;
+    }
+
+    .info-box{
+      display:flex;
+      align-items:flex-start;
+      gap:15px;
+      margin-bottom:25px;
+    }
+
+    .info-box i{
+      width:30px;
+      height:30px;
+      background:#c326d8;
+      color:white;
+      border-radius:50%;
+      display:flex;
+      justify-content:center;
+      align-items:center;
+      font-size:20px;
+    }
+
+    .info-box p,
+    .info-box a{
+      color:#cbd5e1;
+      text-decoration:none;
+      line-height:1.6;
+      font-size:16px;
+    }
+
+    .info-box span{
+      display:block;
+      color:#fff;
+      font-weight:600;
+      margin-bottom:5px;
+    }
+
+    /* MOBILE VIEW */
+
+    @media(max-width:768px){
+
+      .contact{
+        padding:60px 5%;
+      }
+
+      .contact-title{
+        font-size:35px;
+      }
+
+      .contact-container{
+        flex-direction:column;
+      }
+
+      .contact-form,
+      .contact-info{
+        width:100%;
+      }
+    }
+
+
+    
+
+  </style>
+</head>
+
+<body>
+
+  <!-- ================= NAVBAR ================= -->
+
+  <nav>
+
+    <h1>Portfolio</h1>
+
+    <ul>
+      <li><a href="#home">Home</a></li>
+      <li><a href="#about">About</a></li>
+      <li><a href="resume.html">Resume</a></li>
+      <li><a href="portfolio.html">Portfolio</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+
+  </nav>
+
+  <!-- ================= HERO SECTION ================= -->
+
+  <section class="hero" id="home">
+
+    <div class="hero-text">
+
+      <h3>Hello, I'm</h3>
+
+      <h1>Manjunath <br> Shanbhag (Kapil)</h1>
+
+      <span>Sr. Motion Graphic Designer</span><br>
+      <a href="Kapil Resume ref.pdf" class="btn" style="margin: 30px;">Download CV</a>
+
+    </div>
+
+    <div class="hero-image" >
+
+      <img src="CC7441BB-F6AF-4DF3-893F-4FB74EAC861E.png" alt="Kapil Image" >
+
+    </div>
+
+  </section>
+
+  <!-- ================= ABOUT SECTION ================= -->
+
+  <section class="about" id="about">
+
+    <h2 class="section-title">About Me</h2>
+
+    <div class="about-container">
+
+      <!-- VIDEO CARD -->
+
+      <div class="about-card video-card">
+
+        <video controls autoplay muted loop>
+          <source src="Hom page.mp4" type="video/mp4">
+        </video>
+
+      </div>
+
+      <!-- TEXT CARD -->
+
+      <div class="about-card text-card">
+
+        <h2>Hi, I’m Kapil</h2>
+
+        <p>
+          I’m a passionate Motion Designer with 7+ years of experience creating
+          high-quality visual experiences across digital platforms.
+
+          With a strong eye for detail and commitment to creative excellence,
+          I focus on delivering work that blends creativity, precision, and storytelling.
+
+          I specialize in motion graphics, 2D animation, and video editing while
+          continuously exploring new tools, techniques, and creative trends.
+
+          Motion design for me is all about innovation, creativity, and creating
+          work that leaves a lasting impression.
+        </p>
+
+      </div>
+
+    </div>
+
+  </section>
+
+  <!-- ================= CONTACT SECTION ================= -->
+
+   <!-- CONTACT SECTION -->
+
+  <section class="contact" id="contact">
+
+    <h1 class="contact-title">Contact Me</h1>
+
+    <div class="contact-container">
+        <div class="info-box">
+		<img src="adress.png" alt="Executive Chef" class="img-fluid rounded " style="height: 50px; width:50px "  >
+
+
+          <div>
+         <span>Location</span>
+         <span>Bengaluru</span>
+          </div>
+        </div>
+
+        <div class="info-box">
+		<img src="phone-call.png" alt="Executive Chef" class="img-fluid rounded " style="height: 50px; width:50px "  >
+
+          <div>
+            <span>Phone</span>
+            <a href="tel:+919876543210">
+              +91 9901721993
+            </a>
+          </div>
+        </div>
+
+        <div class="info-box">
+		<img src="gmail.png" alt="Executive Chef" class="img-fluid rounded " style="height: 50px; width:50px "  >
+
+          <div>
+            <span>Email</span>
+            <a href="mailto:yourname@gmail.com">kapilshanbhag11234@gmail.com
+            </a>
+          </div>
+        </div>
+
+        <div class="info-box">
+		<img src="internet.png" alt="Executive Chef" class="img-fluid rounded " style="height: 50px; width:50px "  >
+
+          <div>
+            <span>Linked in</span>
+            <a href=" https://www.linkedin.com/in/kapil-shanbhag-074152192">
+              https://www.linkedin.com/in/kapil-shanbhag-074152192/
+            </a>
+          </div>
+        </div>
+
+      </div>
+
+    </div>
+
+  </section>
+
+  <!-- ================= FOOTER ================= -->
+
+  <footer>
+
+    © 2026  | Designed by Swathini Karthikeyan.
+
+  </footer>
+
+</body>
+</html>

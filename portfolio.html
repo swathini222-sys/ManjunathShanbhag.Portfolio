@@ -1,0 +1,283 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Portfolio Video Section</title>
+
+  <style>
+    *{
+      margin:0;
+      padding:0;
+      box-sizing:border-box;
+      font-family:'Poppins',sans-serif;
+      scroll-behavior:smooth;
+    }
+
+    body{
+      background:#0e0e0e;
+      color:white;
+      overflow-x:hidden;
+    }
+     a{
+      text-decoration:none;
+      color:white;
+    }
+     nav{
+      width:100%;
+      padding:20px 8%;
+      display:flex;
+      justify-content:space-between;
+      align-items:center;
+      position:fixed;
+      top:0;
+      left:0;
+      z-index:1000;
+      background:rgba(0,0,0,0.8);
+      backdrop-filter:blur(10px);
+    }
+
+    nav h1{
+      font-size:28px;
+      color:#c326d8;
+      font-weight:700;
+    }
+
+    nav ul{
+      display:flex;
+      list-style:none;
+      gap:30px;
+    }
+
+    nav ul li a{
+      font-size:16px;
+      transition:0.3s;
+    }
+
+    nav ul li a:hover{
+      color:#c326d8;
+    }
+
+
+    /* SECTION */
+    .portfolio-video{
+      padding:60px 20px;
+      text-align:center;
+    }
+
+    /* TITLE */
+    .title{
+      font-size:45px;
+      color:violet;
+      margin-bottom:40px;
+    }
+
+    /* VIDEO GALLERY */
+    .video-gallery{
+      display:flex;
+      justify-content:center;
+      align-items:center;
+      gap:30px;
+      flex-wrap:wrap;
+      padding: 40px;
+    }
+
+    /* VIDEO CONTAINER */
+    .video-container{
+      width:400px;
+    }
+
+    /* VIDEO STYLE */
+    .video-container video{
+      width:100%;
+      height:220px;
+      border-radius:20px;
+      border:4px solid violet;
+      box-shadow:0 0 25px violet;
+      object-fit:cover;
+    }
+   
+      /* MEDIA QUERIES */
+      @media (max-width: 1200px) {
+        .video-container {
+          width: 100%;
+        }
+      }
+.video-container video {
+       transition: transform 0.5s ease;
+}
+.video-container:hover{
+  transform: scale(1.1);
+}
+
+  </style>
+</head>
+
+<body>
+   <nav>
+
+    <h1>Portfolio</h1>
+
+    <ul>
+      <li><a href="#home">Home</a></li>
+      <li><a href="#about">About</a></li>
+      <li><a href="resume.html">Resume</a></li>
+      <li><a href="portfolio.html">Portfolio</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+
+  </nav>
+
+  <!-- PORTFOLIO VIDEO SECTION -->
+  <section class="portfolio-video">
+
+    <h2 class="title" style="padding: 30px; margin-bottom: 20px;">My Portfolio Video</h2>
+
+    <div class="video-gallery">
+      <div class="video-container">
+        <video controls>
+          <source src="Showreel.mp4" type="video/mp4">
+        </video>
+ <p style="padding: 30px;">Showreel 1</p>
+
+      </div>
+
+      <div class="video-container">
+        <video controls>
+          <source src="Showreel 2 (1).mp4" type="video/mp4">
+        </video>
+        <p style="padding: 30px;">Showreel 2</p>
+
+
+      </div>
+
+      <div class="video-container">
+        <video controls>
+          <source src="Showreelm 1_1.mp4" type="video/mp4">
+        </video>
+      <p style="padding: 30px;"> Adavance  3D Motion</p>
+
+      </div>
+    </div>
+
+
+
+
+     <div class="video-gallery">
+
+      <div class="video-container">
+        <video controls>
+          <source src="Google video.mp4" type="video/mp4">
+        </video>
+              <p style="padding: 30px;"> Google Video</p>
+
+      </div>
+
+      <div class="video-container">
+        <video controls>
+          <source src="Insta reels.mp4" type="video/mp4">
+        </video>
+        <p style="padding: 30px;">Insta Reels</p>
+      </div>
+
+      <div class="video-container">
+        <video controls>
+          <source src="UI Animation final.mp4" type="video/mp4">
+        </video>
+        <p style="padding: 30px;">UI Animation</p>
+      </div>
+    </div>
+
+
+
+
+
+     <div class="video-gallery">
+
+      <div class="video-container">
+        <video controls>
+          <source src="Rohan 1.mp4" type="video/mp4">
+        </video>
+        <p style="padding: 30px;">2D Animation Ep-01</p>
+      </div>
+
+      <div class="video-container">
+        <video controls>
+          <source src="Rohan 2.mp4" type="video/mp4">
+        </video>
+        <p style="padding: 30px;">2D Animation Ep-02</p>
+      </div>
+
+      <div class="video-container">
+        <video controls>
+          <source src="Rohan. 3.mp4" type="video/mp4">
+        </video>
+        <p style="padding: 30px;">2D Animation Ep-03</p>
+      </div>
+    </div>
+
+
+
+
+     <div class="video-gallery">
+
+      <div class="video-container">
+        <video controls>
+          <source src="VMware Creative V3.mp4" type="video/mp4">
+        </video>
+        <p style="padding: 30px;">VMware Creative V3</p>
+      </div>
+
+      <div class="video-container">
+        <video controls>
+          <source src="VMware VCF (1).mp4" type="video/mp4">
+        </video>
+        <p style="padding: 30px;">VMware VCF</p>
+      </div>
+
+      <div class="video-container">
+        <video controls>
+          <source src="VMware_Self-Service.mp4" type="video/mp4">
+        </video>
+        <p style="padding: 30px;">VMware Self-Service</p>
+      </div>
+    </div>
+
+
+
+    <div class="video-gallery">
+
+      <div class="video-container">
+        <video controls>
+          <source src="VMware_SMO.mp4" type="video/mp4">
+        </video>
+        <p style="padding: 30px;">VMware SMO</p>
+      </div>
+
+      <div class="video-container">
+        <video controls>
+          <source src="Advertisement.mp4" type="video/mp4" style=" overflow:hidden; ">
+        </video>
+        <p style="padding: 30px; ">Advertisement</p>
+      </div>
+
+      <div class="video-container">
+        <video controls>
+          <source src="Plufo Ad.mp4" type="video/mp4">
+        </video>
+        <p style="padding: 30px;">Plufo Ad</p>
+      </div>
+
+       <div class="video-container">
+        <video controls>
+          <source src="School Video (1).mp4" type="video/mp4">
+        </video>
+        <p style="padding: 30px;">Insta Reels</p>
+      </div>
+
+      </div>
+    </div>
+</section>
+
+</body>
+</html>
